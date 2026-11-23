@@ -1,10 +1,6 @@
 ---
-layout: home
-title: Home
+layout: default
+title: About
+description: Jawad Ahmed is an AI engineer and data science student in Berlin.
 ---
-
-# Welcome to my website
-
-This is my personal website.
-
-I share my projects, research, and technical blogs here.
+{% include about.html %}

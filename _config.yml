@@ -1,10 +1,8 @@
-title: "My Personal Website"
-description: "My personal website and technical blogs"
+title: "Jawad Ahmed"
+description: "AI engineer, data science researcher, and backend developer based in Berlin."
 
 url: "https://enstazao.github.io"
 baseurl: ""
-
-theme: minima
 
 author: "Jawad Ahmed"
 
