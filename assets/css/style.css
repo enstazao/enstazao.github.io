@@ -325,6 +325,21 @@ hr {
   margin: 20px 0;
 }
 
+.post-content img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 24px auto;
+}
+
+.post-content li {
+  margin: 6px 0;
+}
+
+.post-content p {
+  margin: 16px 0;
+}
+
 .post-content h1,
 .post-content h2,
 .post-content h3,
